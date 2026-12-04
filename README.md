@@ -1,26 +1,25 @@
-<!-- Banner (optional) -->
+<!-- Banner -->
 <p align="center">
-  <img src="lab_image.png" alt="Quantum Banner" width="80%"/>
+  <img src="lab_image.png" alt="Quantum Banner" width="80%" />
 </p>
 
 <h1 align="center">Hi there! 👋</h1>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/lokhande-rugwed-667109170/" target="_blank">
-    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=Linkedin&logoColor=white">
+  <a href="https://www.linkedin.com/in/lokhande-rugwed-667109170/">
+    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" />
   </a>
-  <a href="https://twitter.com/LokhandeRugwed" target="_blank">
-    <img alt="X (Twitter)" src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=X&logoColor=white">
+  <a href="https://twitter.com/LokhandeRugwed">
+    <img alt="X (Twitter)" src="https://img.shields.io/badge/X-000000?style=for-the-badge&amp;logo=x&amp;logoColor=white" />
   </a>
-  <a href="https://scholar.google.com/citations?user=MVmBlIIAAAAJ&hl=en" target="_blank">
-    <img alt="Google Scholar" src="https://img.shields.io/badge/Scholar-4285F4?style=for-the-badge&logo=GoogleScholar&logoColor=white">
+  <a href="https://scholar.google.com/citations?user=MVmBlIIAAAAJ&amp;hl=en">
+    <img alt="Google Scholar" src="https://img.shields.io/badge/Scholar-4285F4?style=for-the-badge&amp;logo=googlescholar&amp;logoColor=white" />
   </a>
 </p>
 
-
 ---
 
-<img src="feynman_meme.jpg" width="250" align="right" style="border-radius:8px;">
+<img src="feynman_meme.jpg" alt="Richard Feynman quantum mechanics meme" width="250" align="right" />
 
 ## 👨‍🔬 About Me
 
@@ -51,19 +50,33 @@ Outside of research, I enjoy playing 🏀 **basketball** and going 🥾 **hiking
 ---
 
 <p align="center">
-  🚀 *Always excited to learn, collaborate, and explore the quantum world!*
+  🚀 <em>Always excited to learn, collaborate, and explore the quantum world!</em>
 </p>
 
 ## ⚡️ Stats
 
-<br>
+<p align="center">
+  <img
+    width="390"
+    src="https://github-stats-extended.vercel.app/api?username=rugwed-lokhande&amp;theme=transparent&amp;show_icons=true&amp;rank_icon=github&amp;hide=stars&amp;locale=en"
+    alt="Rugwed Lokhande's GitHub Stats"
+  />
+</p>
 
-<div align=center>
-  <img width=390 src="https://readme-stats.jonas-bernard.dev/api?username=rugwed-lokhande&theme=transparent&count_private=true&show_icons=true&rank_icon=github&hide=stars&locale=en" alt="rugwed-lokhande's GitHub Stats" />
-        
-<img width=390 src="https://github-readme-streak-stats-eight.vercel.app/?user=rugwed-lokhande&theme=transparent" alt="GitHub streak" />
+<p align="center">
+  <img
+    width="390"
+    src="https://github-readme-streak-stats-eight.vercel.app/?user=rugwed-lokhande&amp;theme=transparent"
+    alt="Rugwed Lokhande's GitHub Streak"
+  />
+</p>
 
-<img width=250 src="https://readme-stats.jonas-bernard.dev/api/top-langs?username=rugwed-lokhande&theme=transparent&layout=donut&hide=css&langs_count=8&border_radius=10&show_icons=true&locale=en" alt="rugwed-lokhande's Most Used Languages" />
-</div>
+<p align="center">
+  <img
+    width="350"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=rugwed-lokhande&amp;theme=transparent&amp;layout=donut&amp;hide=css&amp;langs_count=8&amp;border_radius=10&amp;locale=en"
+    alt="Rugwed Lokhande's Most Used Languages"
+  />
+</p>
 
-<hr>
+---
