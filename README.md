@@ -1,6 +1,6 @@
 <!-- Banner -->
 <p align="center">
-  <img src="lab_image.png" alt="Quantum Banner" width="80%" />
+  <img src="github.png" alt="Quantum Banner" width="80%" />
 </p>
 
 <h1 align="center">Hi there! 👋</h1>
@@ -54,29 +54,35 @@ Outside of research, I enjoy playing 🏀 **basketball** and going 🥾 **hiking
 </p>
 
 ## ⚡️ Stats
+## ⚡️ Stats
 
+<!-- GitHub stats: grade, all-time commits, and total contributions -->
 <p align="center">
   <img
     width="390"
-    src="https://github-stats-extended.vercel.app/api?username=rugwed-lokhande&amp;theme=transparent&amp;show_icons=true&amp;rank_icon=github&amp;hide=stars&amp;locale=en"
-    alt="Rugwed Lokhande's GitHub Stats"
+    src="https://github-stats-extended.vercel.app/api?username=rugwed-lokhande&amp;theme=transparent&amp;show_icons=true&amp;rank_icon=default&amp;hide=stars&amp;locale=en&amp;include_all_commits=true&amp;role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&amp;show=contributions"
+    alt="Rugwed Lokhande's GitHub Stats and Rank"
   />
 </p>
 
+<!-- Contribution streak -->
 <p align="center">
   <img
     width="390"
     src="https://github-readme-streak-stats-eight.vercel.app/?user=rugwed-lokhande&amp;theme=transparent"
-    alt="Rugwed Lokhande's GitHub Streak"
+    alt="Rugwed Lokhande's GitHub Contribution Streak"
   />
 </p>
 
+<!-- Languages across accessible personal, organization, and collaborator repositories -->
 <p align="center">
   <img
     width="350"
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=rugwed-lokhande&amp;theme=transparent&amp;layout=donut&amp;hide=css&amp;langs_count=8&amp;border_radius=10&amp;locale=en"
-    alt="Rugwed Lokhande's Most Used Languages"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=rugwed-lokhande&amp;theme=transparent&amp;layout=donut&amp;hide=css&amp;langs_count=8&amp;border_radius=10&amp;locale=en&amp;role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR"
+    alt="Languages Across Rugwed Lokhande's Repositories"
   />
 </p>
+
+---
 
 ---
